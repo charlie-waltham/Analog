@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "facing=east,mode=add,powered=false": {
+      "model": "analog:block/analog_calculator_add",
+      "y": 270
+    },
+    "facing=east,mode=add,powered=true": {
+      "model": "analog:block/analog_calculator_add_powered",
+      "y": 270
+    },
+    "facing=east,mode=divide,powered=false": {
+      "model": "analog:block/analog_calculator_divide",
+      "y": 270
+    },
+    "facing=east,mode=divide,powered=true": {
+      "model": "analog:block/analog_calculator_divide_powered",
+      "y": 270
+    },
+    "facing=east,mode=multiply,powered=false": {
+      "model": "analog:block/analog_calculator_multiply",
+      "y": 270
+    },
+    "facing=east,mode=multiply,powered=true": {
+      "model": "analog:block/analog_calculator_multiply_powered",
+      "y": 270
+    },
+    "facing=east,mode=subtract,powered=false": {
+      "model": "analog:block/analog_calculator_subtract",
+      "y": 270
+    },
+    "facing=east,mode=subtract,powered=true": {
+      "model": "analog:block/analog_calculator_subtract_powered",
+      "y": 270
+    },
+    "facing=north,mode=add,powered=false": {
+      "model": "analog:block/analog_calculator_add",
+      "y": 180
+    },
+    "facing=north,mode=add,powered=true": {
+      "model": "analog:block/analog_calculator_add_powered",
+      "y": 180
+    },
+    "facing=north,mode=divide,powered=false": {
+      "model": "analog:block/analog_calculator_divide",
+      "y": 180
+    },
+    "facing=north,mode=divide,powered=true": {
+      "model": "analog:block/analog_calculator_divide_powered",
+      "y": 180
+    },
+    "facing=north,mode=multiply,powered=false": {
+      "model": "analog:block/analog_calculator_multiply",
+      "y": 180
+    },
+    "facing=north,mode=multiply,powered=true": {
+      "model": "analog:block/analog_calculator_multiply_powered",
+      "y": 180
+    },
+    "facing=north,mode=subtract,powered=false": {
+      "model": "analog:block/analog_calculator_subtract",
+      "y": 180
+    },
+    "facing=north,mode=subtract,powered=true": {
+      "model": "analog:block/analog_calculator_subtract_powered",
+      "y": 180
+    },
+    "facing=south,mode=add,powered=false": {
+      "model": "analog:block/analog_calculator_add"
+    },
+    "facing=south,mode=add,powered=true": {
+      "model": "analog:block/analog_calculator_add_powered"
+    },
+    "facing=south,mode=divide,powered=false": {
+      "model": "analog:block/analog_calculator_divide"
+    },
+    "facing=south,mode=divide,powered=true": {
+      "model": "analog:block/analog_calculator_divide_powered"
+    },
+    "facing=south,mode=multiply,powered=false": {
+      "model": "analog:block/analog_calculator_multiply"
+    },
+    "facing=south,mode=multiply,powered=true": {
+      "model": "analog:block/analog_calculator_multiply_powered"
+    },
+    "facing=south,mode=subtract,powered=false": {
+      "model": "analog:block/analog_calculator_subtract"
+    },
+    "facing=south,mode=subtract,powered=true": {
+      "model": "analog:block/analog_calculator_subtract_powered"
+    },
+    "facing=west,mode=add,powered=false": {
+      "model": "analog:block/analog_calculator_add",
+      "y": 90
+    },
+    "facing=west,mode=add,powered=true": {
+      "model": "analog:block/analog_calculator_add_powered",
+      "y": 90
+    },
+    "facing=west,mode=divide,powered=false": {
+      "model": "analog:block/analog_calculator_divide",
+      "y": 90
+    },
+    "facing=west,mode=divide,powered=true": {
+      "model": "analog:block/analog_calculator_divide_powered",
+      "y": 90
+    },
+    "facing=west,mode=multiply,powered=false": {
+      "model": "analog:block/analog_calculator_multiply",
+      "y": 90
+    },
+    "facing=west,mode=multiply,powered=true": {
+      "model": "analog:block/analog_calculator_multiply_powered",
+      "y": 90
+    },
+    "facing=west,mode=subtract,powered=false": {
+      "model": "analog:block/analog_calculator_subtract",
+      "y": 90
+    },
+    "facing=west,mode=subtract,powered=true": {
+      "model": "analog:block/analog_calculator_subtract_powered",
+      "y": 90
+    }
+  }
+}

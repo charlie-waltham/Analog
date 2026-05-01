@@ -1,0 +1,14 @@
+// 1.21.1	2026-05-02T00:01:18.5527498	Registrate Provider for analog [Registries, Data Maps, Recipes, Advancements, Loot Tables, Tags (blocks), Tags (enchantments), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
+3775b3472cd9ef0c72a0221344d1ba08e68a31ff assets/analog/blockstates/analog_calculator.json
+42f236b8863d1a11e84fce695db44251c13aec93 assets/analog/lang/en_ud.json
+876fff436cd78940714b203796cb74883f77d5da assets/analog/lang/en_us.json
+e212ee197774889d5ed68b0befdc96bc158d2b49 assets/analog/models/block/analog_calculator_add.json
+99c4dd72b561f374fee33755b16fc87f6c210505 assets/analog/models/block/analog_calculator_add_powered.json
+cc58b6e761e2835315b64ae2a54be8b22f9d579d assets/analog/models/block/analog_calculator_divide.json
+1a08ff25d76e878a6437e4c2ec8eae8904d2b5e2 assets/analog/models/block/analog_calculator_divide_powered.json
+13dfdcbe5133c4df864fbb4266c6b6690df76d44 assets/analog/models/block/analog_calculator_multiply.json
+2540a709f40ab8494e9d497472e9ce4116363a6a assets/analog/models/block/analog_calculator_multiply_powered.json
+31f221fb09ad5eec9ec653c5d067c58e3ce69939 assets/analog/models/block/analog_calculator_subtract.json
+743d69e7850a6d0e95b063c9cd03e32e926bf345 assets/analog/models/block/analog_calculator_subtract_powered.json
+e212ee197774889d5ed68b0befdc96bc158d2b49 assets/analog/models/item/analog_calculator.json
+a7d150db9c52a9a97135e7d3926b5c97395e6235 data/analog/loot_table/blocks/analog_calculator.json

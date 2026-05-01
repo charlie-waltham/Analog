@@ -1,0 +1,8 @@
+calculator
+weighted sum
+running average block
+comparator with sensible side connections
+gyroscope with 2 outputs (4 bits each 0-16)
+block that casts 2-signal 8 bits to 1-signal 4 bits (i.e. s3 = s1 + (s2 / 15))
+analog (1 wire) to binary (4 wires) converter and vice versa
+redstone dust that doesnt lose power to transmit analog signals easily

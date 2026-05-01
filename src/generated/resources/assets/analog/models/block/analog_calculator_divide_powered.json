@@ -1,0 +1,6 @@
+{
+  "parent": "analog:block/analog_calculator_divide",
+  "textures": {
+    "torch": "minecraft:block/redstone_torch"
+  }
+}

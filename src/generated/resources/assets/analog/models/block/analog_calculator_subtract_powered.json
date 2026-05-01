@@ -1,0 +1,6 @@
+{
+  "parent": "analog:block/analog_calculator_subtract",
+  "textures": {
+    "torch": "minecraft:block/redstone_torch"
+  }
+}

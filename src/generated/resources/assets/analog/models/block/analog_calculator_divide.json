@@ -1,0 +1,6 @@
+{
+  "parent": "analog:block/diodes/analog_calculator",
+  "textures": {
+    "symbol": "analog:block/diodes/analog_calculator/divide"
+  }
+}

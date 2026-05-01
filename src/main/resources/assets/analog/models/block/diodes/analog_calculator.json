@@ -1,0 +1,80 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
+	"render_type": "minecraft:cutout_mipped",
+	"ambientocclusion": false,
+	"textures": {
+		"comparator": "block/comparator",
+		"particle": "block/smooth_stone",
+		"smooth_stone": "block/smooth_stone",
+		"torch": "block/redstone_torch_off",
+		"symbol": "analog:block/diodes/analog_calculator/add"
+	},
+	"elements": [
+		{
+			"name": "base",
+			"from": [0, 0, 0],
+			"to": [16, 2, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 0]},
+			"faces": {
+				"north": {"uv": [0, 14, 16, 16], "texture": "#smooth_stone"},
+				"east": {"uv": [0, 14, 16, 16], "texture": "#smooth_stone"},
+				"south": {"uv": [0, 14, 16, 16], "texture": "#smooth_stone"},
+				"west": {"uv": [0, 14, 16, 16], "texture": "#smooth_stone"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#comparator"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#smooth_stone"}
+			}
+		},
+		{
+			"name": "symbol",
+			"from": [4, 2, 3],
+			"to": [12, 3, 11],
+			"faces": {
+				"north": {"uv": [8, 3, 16, 4], "texture": "#symbol"},
+				"east": {"uv": [8, 0, 16, 1], "texture": "#symbol"},
+				"south": {"uv": [8, 1, 16, 2], "texture": "#symbol"},
+				"west": {"uv": [8, 2, 16, 3], "texture": "#symbol"},
+				"up": {"uv": [8, 8, 0, 0], "texture": "#symbol"}
+			}
+		},
+		{
+			"name": "torch",
+			"from": [6, 1, 1],
+			"to": [10, 7, 3],
+			"faces": {
+				"north": {"uv": [6, 5, 10, 11], "texture": "#torch"},
+				"south": {"uv": [6, 5, 10, 11], "texture": "#torch"}
+			}
+		},
+		{
+			"name": "torch",
+			"from": [7, 1, 0],
+			"to": [9, 7, 4],
+			"faces": {
+				"east": {"uv": [6, 5, 10, 11], "texture": "#torch"},
+				"west": {"uv": [6, 5, 10, 11], "texture": "#torch"}
+			}
+		},
+		{
+			"name": "torch_top",
+			"from": [7, 5, 1],
+			"to": [9, 6, 3],
+			"faces": {
+				"up": {"uv": [7, 6, 9, 8], "texture": "#torch"}
+			}
+		}
+	],
+	"display": {
+		"gui": {
+			"rotation": [30, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.625, 0.625, 0.625]
+		},
+		"fixed": {
+			"rotation": [-90, 0, 0],
+			"translation": [0, 0, -5],
+			"scale": [0.5, 0.5, 0.5]
+		}
+	}
+}
